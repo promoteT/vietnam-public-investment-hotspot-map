@@ -1,0 +1,13 @@
+rank,province_name,region,infrastructure_momentum_score,demand_conversion_score,economic_pull_score,risk_penalty,final_hotspot_score,hotspot_archetype
+1,Hai Phong,Northern,87.8,50.4,68.8,28.1,100.0,Infrastructure-led but demand-uncertain
+2,Binh Duong,Southern,54.6,80.5,60.9,23.0,99.1,High-conviction hotspot
+3,Dong Nai,Southern,100.0,52.7,47.9,36.2,93.7,Infrastructure-led but demand-uncertain
+4,Bac Ninh,Northern,29.2,56.3,72.3,28.7,74.6,High-upside but high-risk hotspot
+5,Bac Giang,Northern,46.1,36.0,48.6,35.8,62.7,Watchlist market
+6,Hung Yen,Northern,35.6,38.0,38.1,37.5,54.4,Watchlist market
+7,Ba Ria - Vung Tau,Southern,74.0,33.7,23.8,50.5,54.3,Watchlist market
+8,Ho Chi Minh City,Southern,74.7,56.0,54.3,72.3,46.4,Watchlist market
+9,Quang Ninh,Northern,81.6,25.6,15.8,62.9,40.3,Infrastructure-led but demand-uncertain
+10,Ha Noi,Northern,43.0,48.8,47.3,71.6,28.0,Watchlist market
+11,Long An,Southern,29.0,33.8,26.0,63.9,19.5,Watchlist market
+12,Tay Ninh,Southern,0.0,7.0,5.4,55.9,0.0,Watchlist market

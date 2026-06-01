@@ -1,0 +1,13 @@
+province_id,province_name,region,economic_zone,distance_to_hcmc_km,distance_to_hanoi_km,notes
+1,Ho Chi Minh City,Southern,Southern Key Economic Zone,0,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+2,Binh Duong,Southern,Southern Key Economic Zone,30,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+3,Dong Nai,Southern,Southern Key Economic Zone,35,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+4,Long An,Southern,Mekong Delta Gateway,45,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+5,Ba Ria - Vung Tau,Southern,Southern Key Economic Zone,95,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+6,Tay Ninh,Southern,Southern Border Economic Zone,95,,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+7,Ha Noi,Northern,Northern Key Economic Zone,,0,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+8,Hung Yen,Northern,Northern Key Economic Zone,,35,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+9,Bac Ninh,Northern,Northern Key Economic Zone,,35,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+10,Hai Phong,Northern,Northern Coastal Economic Zone,,120,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+11,Quang Ninh,Northern,Northern Coastal Economic Zone,,155,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+12,Bac Giang,Northern,Northern Industrial Belt,,55,"Sample data for portfolio demonstration. Replace with official provincial data when available."

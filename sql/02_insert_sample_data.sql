@@ -1,0 +1,97 @@
+-- 02_insert_sample_data.sql
+-- Inserts realistic but non-official sample data.
+-- Source note used throughout: Sample data for portfolio demonstration. Replace with official provincial data when available.
+
+INSERT INTO provinces VALUES
+(1,'Ho Chi Minh City','Southern','Southern Key Economic Zone',0,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(2,'Binh Duong','Southern','Southern Key Economic Zone',30,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(3,'Dong Nai','Southern','Southern Key Economic Zone',35,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(4,'Long An','Southern','Mekong Delta Gateway',45,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(5,'Ba Ria - Vung Tau','Southern','Southern Key Economic Zone',95,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(6,'Tay Ninh','Southern','Southern Border Economic Zone',95,NULL,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(7,'Ha Noi','Northern','Northern Key Economic Zone',NULL,0,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(8,'Hung Yen','Northern','Northern Key Economic Zone',NULL,35,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(9,'Bac Ninh','Northern','Northern Key Economic Zone',NULL,35,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(10,'Hai Phong','Northern','Northern Coastal Economic Zone',NULL,120,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(11,'Quang Ninh','Northern','Northern Coastal Economic Zone',NULL,155,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(12,'Bac Giang','Northern','Northern Industrial Belt',NULL,55,'Sample data for portfolio demonstration. Replace with official provincial data when available.');
+
+INSERT INTO public_investment VALUES
+(1,2025,72000,0.82,7.35,0.065,0.12,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(2,2025,26500,0.86,9.14,0.071,0.15,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(3,2025,41500,0.80,12.21,0.083,0.19,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(4,2025,18500,0.74,10.28,0.076,0.17,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(5,2025,22500,0.78,18.75,0.088,0.14,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(6,2025,9800,0.70,8.17,0.061,0.10,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(7,2025,68000,0.79,8.00,0.060,0.11,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(8,2025,16500,0.81,12.69,0.079,0.16,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(9,2025,18500,0.84,12.33,0.072,0.13,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(10,2025,31500,0.85,15.00,0.081,0.18,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(11,2025,24500,0.77,17.50,0.085,0.12,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(12,2025,14500,0.83,7.63,0.066,0.14,'Sample data for portfolio demonstration. Replace with official provincial data when available.');
+
+INSERT INTO economic_indicators VALUES
+(1,2025,5.7,4200,950,9800000,1.1,83,11800000,2.3,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(2,2025,8.1,3100,210,2900000,2.4,84,9200000,3.8,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(3,2025,7.5,2800,165,3400000,2.1,48,7800000,3.4,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(4,2025,7.2,1200,95,1800000,2.0,38,6800000,3.0,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(5,2025,7.0,1600,80,1200000,1.4,62,7600000,2.7,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(6,2025,6.4,850,55,1200000,1.2,32,5900000,2.1,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(7,2025,6.2,3900,520,8500000,1.5,50,10500000,2.6,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(8,2025,8.0,1700,120,1300000,1.8,42,7200000,3.1,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(9,2025,7.8,5200,180,1500000,1.6,43,8300000,3.6,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(10,2025,8.3,4500,160,2100000,1.4,47,7900000,3.5,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(11,2025,7.1,1300,65,1400000,1.0,68,7400000,2.2,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(12,2025,8.0,2500,140,1900000,1.7,35,6500000,3.4,'Sample data for portfolio demonstration. Replace with official provincial data when available.');
+
+INSERT INTO real_estate_market VALUES
+(1,2025,18000,68,145000000,180,88,70,72,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(2,2025,15000,82,52000000,145,35,25,25,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(3,2025,12000,76,48000000,150,45,35,38,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(4,2025,9000,60,38000000,155,52,58,70,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(5,2025,6500,68,62000000,148,52,48,50,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(6,2025,3500,55,25000000,128,38,46,52,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(7,2025,17000,66,125000000,175,84,68,70,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(8,2025,7000,73,42000000,140,42,35,38,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(9,2025,6500,79,46000000,142,40,28,30,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(10,2025,8000,80,50000000,138,42,28,28,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(11,2025,5000,58,58000000,135,57,52,60,'Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(12,2025,5500,74,36000000,132,38,34,40,'Sample data for portfolio demonstration. Replace with official provincial data when available.');
+
+INSERT INTO infrastructure_projects VALUES
+(1,'Ring Road 3 HCMC package',1,'Ring road','Under construction',2026,75000,85,'Urban orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(2,'Metro Line 1 Ben Thanh - Suoi Tien',1,'Metro','Completed',2024,43000,88,'Urban transit','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(3,'HCMC - Moc Bai Expressway interface',1,'Expressway','Approved',2027,17000,70,'Interprovincial corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(4,'Binh Duong regional industrial road upgrades',2,'Industrial connectivity','Under construction',2026,12000,78,'Industrial logistics','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(5,'Ring Road 3 Binh Duong section',2,'Ring road','Under construction',2026,19000,82,'Regional orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(6,'Bau Bang - My Phuoc logistics corridor',2,'Expressway','Approved',2028,9500,68,'Industrial corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(7,'Long Thanh International Airport phase 1',3,'Airport','Under construction',2026,109000,98,'Airport gateway','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(8,'Ben Luc - Long Thanh Expressway',3,'Expressway','Under construction',2026,31000,92,'East-west corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(9,'Bien Hoa - Vung Tau Expressway',3,'Expressway','Under construction',2027,18000,88,'Port-airport corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(10,'Ben Luc - Long Thanh Expressway Long An section',4,'Expressway','Under construction',2026,17000,84,'HCMC bypass','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(11,'HCMC - Trung Luong capacity upgrades',4,'Expressway','Approved',2027,8000,64,'Western gateway','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(12,'Provincial industrial access roads',4,'Industrial connectivity','Proposed',2028,6500,58,'Industrial access','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(13,'Cai Mep - Thi Vai port expansion',5,'Port','Under construction',2026,24000,90,'Deepwater port','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(14,'Bien Hoa - Vung Tau Expressway BRVT section',5,'Expressway','Under construction',2027,15000,86,'Port corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(15,'Phuoc An bridge',5,'Bridge','Under construction',2027,4800,70,'Port-industrial link','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(16,'HCMC - Moc Bai Expressway Tay Ninh section',6,'Expressway','Approved',2027,13000,78,'Border corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(17,'Moc Bai border economic zone access',6,'Industrial connectivity','Proposed',2028,5000,62,'Border trade','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(18,'Dau Giay - Lien Khuong connector influence',6,'Expressway','Proposed',2029,7000,50,'Regional connector','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(19,'Ring Road 4 Hanoi section',7,'Ring road','Approved',2027,85000,88,'Capital orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(20,'Urban metro network extensions',7,'Metro','Under construction',2029,60000,76,'Urban transit','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(21,'Red River bridge connectivity program',7,'Bridge','Approved',2028,12000,66,'Urban expansion','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(22,'Ring Road 4 Hung Yen section',8,'Ring road','Approved',2027,22000,82,'Capital satellite orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(23,'Hanoi - Hung Yen industrial connector',8,'Industrial connectivity','Under construction',2026,7000,72,'Satellite industrial link','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(24,'Hung Yen bridge and access upgrades',8,'Bridge','Approved',2027,6000,62,'Commuter link','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(25,'Ring Road 4 Bac Ninh section',9,'Ring road','Approved',2027,21000,80,'Capital orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(26,'Bac Ninh industrial corridor upgrades',9,'Industrial connectivity','Under construction',2026,9000,84,'FDI industrial link','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(27,'Yen Vien - Pha Lai railway upgrade',9,'Railway','Proposed',2029,7000,58,'Freight rail','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(28,'Lach Huyen port expansion',10,'Port','Under construction',2026,30000,92,'Deepwater logistics','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(29,'Ha Long - Hai Phong expressway connectivity',10,'Expressway','Completed',2018,13000,82,'Coastal corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(30,'Hai Phong logistics park access roads',10,'Industrial connectivity','Under construction',2026,8000,78,'Port logistics','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(31,'Van Don - Mong Cai Expressway',11,'Expressway','Completed',2022,12000,78,'Border tourism trade','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(32,'Quang Ninh coastal road',11,'Expressway','Under construction',2026,9500,70,'Tourism corridor','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(33,'Van Don airport area upgrades',11,'Airport','Completed',2018,7500,62,'Airport tourism','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(34,'Bac Giang industrial corridor upgrades',12,'Industrial connectivity','Under construction',2026,8500,80,'FDI manufacturing','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(35,'Hanoi - Bac Giang expressway capacity improvements',12,'Expressway','Completed',2023,7000,74,'Capital-manufacturing link','Sample data for portfolio demonstration. Replace with official provincial data when available.'),
+(36,'Ring Road 5 influence corridors',12,'Ring road','Proposed',2029,10000,55,'Regional orbital','Sample data for portfolio demonstration. Replace with official provincial data when available.');

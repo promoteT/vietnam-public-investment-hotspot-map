@@ -1,0 +1,13 @@
+province_name,region,final_hotspot_score,risk_penalty,matrix_quadrant,interpretation
+Hai Phong,Northern,100.0,28.1,High Opportunity / High Risk,"Strong opportunity signal, but execution and absorption controls remain important."
+Binh Duong,Southern,99.1,23.0,High Opportunity / Low Risk,"Strong opportunity signal with comparatively manageable sample risk."
+Dong Nai,Southern,93.7,36.2,High Opportunity / High Risk,"Strong opportunity signal, but execution and absorption controls remain important."
+Bac Ninh,Northern,74.6,28.7,High Opportunity / High Risk,"Strong opportunity signal, but execution and absorption controls remain important."
+Bac Giang,Northern,62.7,35.8,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Hung Yen,Northern,54.4,37.5,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Ba Ria - Vung Tau,Southern,54.3,50.5,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Ho Chi Minh City,Southern,46.4,72.3,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Quang Ninh,Northern,40.3,62.9,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Ha Noi,Northern,28.0,71.6,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Long An,Southern,19.5,63.9,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."
+Tay Ninh,Southern,0.0,55.9,Low Priority / Watchlist,"Monitor infrastructure delivery, FDI inflow, and absorption before large-scale entry."

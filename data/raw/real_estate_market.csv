@@ -1,0 +1,13 @@
+province_id,year,housing_supply_units,absorption_rate,avg_primary_price_vnd_m2,land_price_index,affordability_stress_score,legal_bottleneck_score,speculation_risk_score,source_note
+1,2025,18000,68,145000000,180,88,70,72,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+2,2025,15000,82,52000000,145,35,25,25,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+3,2025,12000,76,48000000,150,45,35,38,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+4,2025,9000,60,38000000,155,52,58,70,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+5,2025,6500,68,62000000,148,52,48,50,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+6,2025,3500,55,25000000,128,38,46,52,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+7,2025,17000,66,125000000,175,84,68,70,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+8,2025,7000,73,42000000,140,42,35,38,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+9,2025,6500,79,46000000,142,40,28,30,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+10,2025,8000,80,50000000,138,42,28,28,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+11,2025,5000,58,58000000,135,57,52,60,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+12,2025,5500,74,36000000,132,38,34,40,"Sample data for portfolio demonstration. Replace with official provincial data when available."

@@ -1,0 +1,13 @@
+province_id,year,public_investment_vnd_bn,disbursement_rate,public_investment_per_capita,public_investment_to_grdp,yoy_growth,source_note
+1,2025,72000,0.82,7.35,0.065,0.12,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+2,2025,26500,0.86,9.14,0.071,0.15,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+3,2025,41500,0.80,12.21,0.083,0.19,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+4,2025,18500,0.74,10.28,0.076,0.17,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+5,2025,22500,0.78,18.75,0.088,0.14,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+6,2025,9800,0.70,8.17,0.061,0.10,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+7,2025,68000,0.79,8.00,0.060,0.11,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+8,2025,16500,0.81,12.69,0.079,0.16,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+9,2025,18500,0.84,12.33,0.072,0.13,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+10,2025,31500,0.85,15.00,0.081,0.18,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+11,2025,24500,0.77,17.50,0.085,0.12,"Sample data for portfolio demonstration. Replace with official provincial data when available."
+12,2025,14500,0.83,7.63,0.066,0.14,"Sample data for portfolio demonstration. Replace with official provincial data when available."
